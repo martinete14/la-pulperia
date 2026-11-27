@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <!-- el mate de La Pulpería adentro de un sello amarillo, para usarlo sobre fondo oscuro -->
+  <circle cx="40" cy="40" r="37" fill="#ffe600" stroke="#141414" stroke-width="4"/>
+  <g transform="translate(9 10) scale(.95)">
+    <path d="M41 25 L56 4" stroke="#141414" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M14 30 C6 38 8 55 21 59 C27 61 37 61 43 59 C56 55 58 38 50 30 Z" fill="#141414"/>
+    <rect x="13" y="22" width="38" height="9" rx="2.5" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+    <ellipse cx="32" cy="22.5" rx="15" ry="3.5" fill="#2ee57a" stroke="#141414" stroke-width="3"/>
+    <path d="M22 42 C24 48 30 51 36 50" stroke="#ff4fa3" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

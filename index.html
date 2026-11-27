@@ -1,62 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141414">
+  <title>La Pulpería · Almacén y bodegón porteño</title>
+  <meta name="description" content="La Pulpería: yerbas, mates, alfajores y almacén criollo. Proyecto de Martín Villagra para DAW.">
 
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Grilli - Amazing & Delicious Food</title>
-  <meta name="title" content="Grilli - Amazing & Delicious Food">
-  <meta name="description" content="This is a Restaurant html template made by codewithsadee">
+  <link rel="icon" href="./assets/images/pulperia/logo-mate.svg" type="image/svg+xml">
 
-  <!-- 
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
-
-  <!-- 
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
-
-  <!-- 
-    - custom css link
-  -->
+  <!-- fuentes de la identidad de La Pulpería, servidas desde el propio servidor -->
+  <link rel="stylesheet" href="./assets/css/fonts.css">
   <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/pulperia.css">
 
-  <!-- 
-    - preload images
-  -->
-  <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
-  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
-  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
-
+  <link rel="preload" as="image" href="./assets/images/pulperia/hero-1.jpg">
 </head>
 
 <body id="top">
 
-  <!-- 
-    - #PRELOADER
-  -->
+  <!-- #PRELOADER -->
 
   <div class="preload" data-preaload>
     <div class="circle"></div>
-    <p class="text">Grilli</p>
+    <p class="text">La Pulpería</p>
   </div>
 
 
-
-
-
-  <!-- 
-    - #TOP BAR
-  -->
+  <!-- #TOPBAR: los datos son los del servidor, no de un local de verdad -->
 
   <div class="topbar">
     <div class="container">
@@ -65,10 +37,7 @@
         <div class="icon">
           <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
         </div>
-
-        <span class="span">
-          Restaurant St, Delicious City, London 9578, UK
-        </span>
+        <span class="span">localhost/pulperia · Ubuntu Server + nginx</span>
       </address>
 
       <div class="separator"></div>
@@ -77,130 +46,93 @@
         <div class="icon">
           <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
         </div>
-
-        <span class="span">Daily : 8.00 am to 10.00 pm</span>
+        <span class="span">Abierto mientras la VM esté encendida</span>
       </div>
 
-      <a href="tel:+11234567890" class="topbar-item link">
+      <a href="https://github.com/martinete14/la-pulperia" class="topbar-item link" target="_blank" rel="noopener">
         <div class="icon">
-          <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+          <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
         </div>
-
-        <span class="span">+1 123 456 7890</span>
-      </a>
-
-      <div class="separator"></div>
-
-      <a href="mailto:booking@restaurant.com" class="topbar-item link">
-        <div class="icon">
-          <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-        </div>
-
-        <span class="span">booking@restaurant.com</span>
+        <span class="span">martinete14/la-pulperia</span>
       </a>
 
     </div>
   </div>
 
 
-
-
-
-  <!-- 
-    - #HEADER
-  -->
+  <!-- #HEADER -->
 
   <header class="header" data-header>
     <div class="container">
 
-      <a href="#" class="logo">
-        <img src="./assets/images/logo.svg" width="160" height="50" alt="Grilli - Home">
+      <a href="#top" class="logo">
+        <img src="./assets/images/pulperia/logo-sello.svg" width="50" height="50" alt="">
+        <span class="logo-text">La Pulpería</span>
       </a>
 
       <nav class="navbar" data-navbar>
 
-        <button class="close-btn" aria-label="close menu" data-nav-toggler>
+        <button class="close-btn" aria-label="Cerrar menú" data-nav-toggler>
           <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
         </button>
 
-        <a href="#" class="logo">
-          <img src="./assets/images/logo.svg" width="160" height="50" alt="Grilli - Home">
+        <a href="#top" class="logo">
+          <img src="./assets/images/pulperia/logo-sello.svg" width="50" height="50" alt="">
+          <span class="logo-text">La Pulpería</span>
         </a>
 
         <ul class="navbar-list">
-
           <li class="navbar-item">
             <a href="#home" class="navbar-link hover-underline active">
               <div class="separator"></div>
-
-              <span class="span">Home</span>
+              <span class="span">Inicio</span>
             </a>
           </li>
-
           <li class="navbar-item">
-            <a href="#menu" class="navbar-link hover-underline">
+            <a href="#pizarra" class="navbar-link hover-underline">
               <div class="separator"></div>
-
-              <span class="span">Menus</span>
+              <span class="span">La pizarra</span>
             </a>
           </li>
-
           <li class="navbar-item">
-            <a href="#about" class="navbar-link hover-underline">
+            <a href="#historia" class="navbar-link hover-underline">
               <div class="separator"></div>
-
-              <span class="span">About Us</span>
+              <span class="span">La historia</span>
             </a>
           </li>
-
           <li class="navbar-item">
-            <a href="#" class="navbar-link hover-underline">
+            <a href="#afiches" class="navbar-link hover-underline">
               <div class="separator"></div>
-
-              <span class="span">Our Chefs</span>
+              <span class="span">Consejos</span>
             </a>
           </li>
-
           <li class="navbar-item">
-            <a href="#" class="navbar-link hover-underline">
+            <a href="#encargos" class="navbar-link hover-underline">
               <div class="separator"></div>
-
-              <span class="span">Contact</span>
+              <span class="span">Encargos</span>
             </a>
           </li>
-
         </ul>
 
         <div class="text-center">
-          <p class="headline-1 navbar-title">Visit Us</p>
-
-          <address class="body-4">
-            Restaurant St, Delicious City, <br>
-            London 9578, UK
-          </address>
-
-          <p class="body-4 navbar-text">Open: 9.30 am - 2.30pm</p>
-
-          <a href="mailto:booking@grilli.com" class="body-4 sidebar-link">booking@grilli.com</a>
-
+          <p class="headline-1 navbar-title">Lo de allá, acá</p>
+          <address class="body-4">Servido por nginx desde<br>un Ubuntu Server en VirtualBox</address>
+          <p class="body-4 navbar-text">Proyecto de Despliegue · 2.º DAW</p>
           <div class="separator"></div>
-
-          <p class="contact-label">Booking Request</p>
-
-          <a href="tel:+88123123456" class="body-1 contact-number hover-underline">
-            +88-123-123456
+          <p class="contact-label">Hecho por</p>
+          <a href="https://github.com/martinete14" class="body-1 contact-number hover-underline" target="_blank" rel="noopener">
+            Martín Villagra
           </a>
         </div>
 
       </nav>
 
-      <a href="#" class="btn btn-secondary">
-        <span class="text text-1">Find A Table</span>
-
-        <span class="text text-2" aria-hidden="true">Find A Table</span>
+      <a href="#encargos" class="btn btn-secondary">
+        <span class="text text-1">Hacer un encargo</span>
+        <span class="text text-2" aria-hidden="true">Hacer un encargo</span>
       </a>
 
-      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+      <button class="nav-open-btn" aria-label="Abrir menú" data-nav-toggler>
         <span class="line line-1"></span>
         <span class="line line-2"></span>
         <span class="line line-3"></span>
@@ -212,540 +144,409 @@
   </header>
 
 
-
-
-
   <main>
     <article>
 
-      <!-- 
-        - #HERO
-      -->
+      <!-- #HERO -->
 
-      <section class="hero text-center" aria-label="home" id="home">
+      <section class="hero text-center" aria-label="inicio" id="home">
 
         <ul class="hero-slider" data-hero-slider>
 
           <li class="slider-item active" data-hero-slider-item>
-
             <div class="slider-bg">
-              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
+              <img src="./assets/images/pulperia/hero-1.jpg" width="1880" height="950" alt="" class="img-cover">
             </div>
-
-            <p class="label-2 section-subtitle slider-reveal">Tradational & Hygine</p>
-
+            <p class="label-2 section-subtitle slider-reveal">Almacén y bodegón porteño</p>
             <h1 class="display-1 hero-title slider-reveal">
-              For the love of <br>
-              delicious food
+              Yerba, mate <br>
+              y <span class="tinta tinta-verde">algo rico</span>
             </h1>
-
             <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
+              Treinta yerbas de Argentina, Paraguay, Uruguay y Brasil, y todo lo que va con el mate.
             </p>
-
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            <a href="#pizarra" class="btn btn-primary slider-reveal">
+              <span class="text text-1">Ver la pizarra</span>
+              <span class="text text-2" aria-hidden="true">Ver la pizarra</span>
             </a>
-
           </li>
 
           <li class="slider-item" data-hero-slider-item>
-
             <div class="slider-bg">
-              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
+              <img src="./assets/images/pulperia/hero-2.jpg" width="1880" height="950" alt="" class="img-cover">
             </div>
-
-            <p class="label-2 section-subtitle slider-reveal">delightful experience</p>
-
+            <p class="label-2 section-subtitle slider-reveal">Para regalar o para no compartir</p>
             <h1 class="display-1 hero-title slider-reveal">
-              Flavors Inspired by <br>
-              the Seasons
+              Lo dulce, <br>
+              <span class="tinta tinta-rosa">como en casa</span>
             </h1>
-
             <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
+              Alfajores del kiosco a la caja amarilla, y dulce de leche para comer a cucharadas.
             </p>
-
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            <a href="#pizarra" class="btn btn-primary slider-reveal">
+              <span class="text text-1">Ver la pizarra</span>
+              <span class="text text-2" aria-hidden="true">Ver la pizarra</span>
             </a>
-
           </li>
 
           <li class="slider-item" data-hero-slider-item>
-
             <div class="slider-bg">
-              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+              <img src="./assets/images/pulperia/hero-3.jpg" width="1880" height="950" alt="" class="img-cover">
             </div>
-
-            <p class="label-2 section-subtitle slider-reveal">amazing & delicious</p>
-
+            <p class="label-2 section-subtitle slider-reveal">Lo de allá, acá</p>
             <h1 class="display-1 hero-title slider-reveal">
-              Where every flavor <br>
-              tells a story
+              El almacén <br>
+              <span class="tinta tinta-celeste">de barrio</span>
             </h1>
-
             <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
+              Termos, materas y lo que no puede faltar en la alacena: chimichurri, galletitas y Mantecol.
             </p>
-
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            <a href="#pizarra" class="btn btn-primary slider-reveal">
+              <span class="text text-1">Ver la pizarra</span>
+              <span class="text text-2" aria-hidden="true">Ver la pizarra</span>
             </a>
-
           </li>
 
         </ul>
 
-        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+        <button class="slider-btn prev" aria-label="Anterior" data-prev-btn>
           <ion-icon name="chevron-back"></ion-icon>
         </button>
 
-        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+        <button class="slider-btn next" aria-label="Siguiente" data-next-btn>
           <ion-icon name="chevron-forward"></ion-icon>
         </button>
 
-        <a href="#" class="hero-btn has-after">
-          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="booking icon">
-
-          <span class="label-2 text-center span">Book A Table</span>
+        <a href="#encargos" class="hero-btn has-after">
+          <img src="./assets/images/pulperia/logo-sello.svg" width="48" height="48" alt="">
+          <span class="label-2 text-center span">Encargá tu kit</span>
         </a>
 
       </section>
 
 
+      <!-- #CATEGORÍAS -->
 
-
-
-      <!-- 
-        - #SERVICE
-      -->
-
-      <section class="section service bg-black-10 text-center" aria-label="service">
+      <section class="section service bg-black-10 text-center" aria-label="categorías">
         <div class="container">
 
-          <p class="section-subtitle label-2">Flavors For Royalty</p>
+          <p class="section-subtitle label-2">Tres de las seis tintas</p>
 
-          <h2 class="headline-1 section-title">We Offer Top Notch</h2>
+          <h2 class="headline-1 section-title">Cada categoría, <span class="tinta tinta-amarillo">su color</span></h2>
 
           <p class="section-text">
-            Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys
-            standard dummy text ever.
+            Como las chapas de La Boca, cada categoría tiene su propia tinta flúor: verde yerba, naranja calabaza,
+            celeste termo, rosa alfajor, amarillo almacén y rojo regalo.
           </p>
 
           <ul class="grid-list">
 
             <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
+              <div class="service-card tinta-borde-verde">
+                <a href="#pizarra" class="has-before hover:shine">
                   <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Breakfast"
-                      class="img-cover">
+                    <img src="./assets/images/pulperia/servicio-yerbas.jpg" width="285" height="336" loading="lazy" alt="Yerbas" class="img-cover">
                   </figure>
                 </a>
-
                 <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Breakfast</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
+                  <h3 class="title-4 card-title"><a href="#pizarra">Yerbas</a></h3>
+                  <a href="#pizarra" class="btn-text hover-underline label-2">Con palo, sin palo, compuestas</a>
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
+              <div class="service-card tinta-borde-naranja">
+                <a href="#pizarra" class="has-before hover:shine">
                   <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Appetizers"
-                      class="img-cover">
+                    <img src="./assets/images/pulperia/servicio-mates.jpg" width="285" height="336" loading="lazy" alt="Mates y bombillas" class="img-cover">
                   </figure>
                 </a>
-
                 <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Appetizers</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
+                  <h3 class="title-4 card-title"><a href="#pizarra">Mates y bombillas</a></h3>
+                  <a href="#pizarra" class="btn-text hover-underline label-2">Calabaza, algarrobo y alpaca</a>
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
+              <div class="service-card tinta-borde-rosa">
+                <a href="#pizarra" class="has-before hover:shine">
                   <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="Drinks"
-                      class="img-cover">
+                    <img src="./assets/images/pulperia/servicio-alfajores.jpg" width="285" height="336" loading="lazy" alt="Alfajores y dulce de leche" class="img-cover">
                   </figure>
                 </a>
-
                 <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Drinks</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
+                  <h3 class="title-4 card-title"><a href="#pizarra">Alfajores y dulce</a></h3>
+                  <a href="#pizarra" class="btn-text hover-underline label-2">Simples, triples y de Mar del Plata</a>
                 </div>
-
               </div>
             </li>
 
           </ul>
 
-          <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape"
-            class="shape shape-1 move-anim">
-          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape"
-            class="shape shape-2 move-anim">
-
         </div>
       </section>
 
 
+      <!-- #HISTORIA -->
 
-
-
-      <!-- 
-        - #ABOUT
-      -->
-
-      <section class="section about text-center" aria-labelledby="about-label" id="about">
+      <section class="section about text-center" aria-labelledby="about-label" id="historia">
         <div class="container">
 
           <div class="about-content">
 
-            <p class="label-2 section-subtitle" id="about-label">Our Story</p>
+            <p class="label-2 section-subtitle" id="about-label">La historia detrás del diseño</p>
 
-            <h2 class="headline-1 section-title">Every Fla vor Tells a Story</h2>
+            <h2 class="headline-1 section-title">De dónde sale <span class="tinta tinta-amarillo">La Pulpería</span></h2>
 
             <p class="section-text">
-              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
-              industrys standard dummy text ever since the when an unknown printer took a galley of type and scrambled
-              it to make a type specimen book It has survived not only five centuries, but also the leap into.
+              La tienda no se parece a las webs del rubro, que suelen ser blancas y de catálogo. Se parece a la calle:
+              a los afiches pegados en las paredes y en las persianas de Buenos Aires, a las chapas pintadas de La Boca
+              y al almacén de barrio. La pulpería era el almacén del campo; el almacén de barrio es su heredero.
             </p>
 
-            <div class="contact-label">Book Through Call</div>
+            <div class="contact-label">Tres fuentes, tres letras</div>
 
-            <a href="tel:+804001234567" class="body-1 contact-number hover-underline">+80 (400) 123 4567</a>
+            <p class="body-1 contact-number fuentes">
+              <span class="f-anton">Anton</span> · <span class="f-marker">Permanent Marker</span> · <span class="f-brico">Bricolage</span>
+            </p>
 
-            <a href="#" class="btn btn-primary">
-              <span class="text text-1">Read More</span>
-
-              <span class="text text-2" aria-hidden="true">Read More</span>
+            <a href="https://github.com/martinete14/daw2/tree/main/WEBSERVICIO/ExamenTienda" class="btn btn-primary" target="_blank" rel="noopener">
+              <span class="text text-1">Ver la tienda en PHP</span>
+              <span class="text text-2" aria-hidden="true">Ver la tienda en PHP</span>
             </a>
 
           </div>
 
           <figure class="about-banner">
-
-            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
-              class="w-100" data-parallax-item data-parallax-speed="1">
+            <img src="./assets/images/pulperia/about-kits.jpg" width="570" height="570" loading="lazy" alt="Kits de La Pulpería" class="w-100" data-parallax-item data-parallax-speed="1">
 
             <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
-              <img src="./assets/images/about-abs-image.jpg" width="285" height="285" loading="lazy" alt=""
-                class="w-100">
+              <img src="./assets/images/pulperia/about-termos.jpg" width="285" height="285" loading="lazy" alt="Termo y matera" class="w-100">
             </div>
 
             <div class="abs-img abs-img-2 has-before">
-              <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="">
+              <img src="./assets/images/pulperia/logo-sello.svg" width="133" height="134" loading="lazy" alt="">
             </div>
-
           </figure>
-
-          <img src="./assets/images/shape-3.png" width="197" height="194" loading="lazy" alt="" class="shape">
 
         </div>
       </section>
 
 
-
-
-
-      <!-- 
-        - #SPECIAL DISH
-      -->
+      <!-- #KIT DEL MES -->
 
       <section class="special-dish text-center" aria-labelledby="dish-label">
 
         <div class="special-dish-banner">
-          <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="special dish"
-            class="img-cover">
+          <img src="./assets/images/pulperia/kit-matero.jpg" width="940" height="900" loading="lazy" alt="Kit matero completo" class="img-cover">
         </div>
 
         <div class="special-dish-content bg-black-10">
           <div class="container">
 
-            <img src="./assets/images/badge-1.png" width="28" height="41" loading="lazy" alt="badge" class="abs-img">
+            <span class="sello-oferta" aria-hidden="true">Kit</span>
 
-            <p class="section-subtitle label-2">Special Dish</p>
+            <p class="section-subtitle label-2">El regalo para el que se va a vivir afuera</p>
 
-            <h2 class="headline-1 section-title">Lobster Tortellini</h2>
+            <h2 class="headline-1 section-title" id="dish-label">Kit matero completo</h2>
 
             <p class="section-text">
-              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
-              industrys standard dummy text ever since the when an unknown printer took a galley of type.
+              Matera Broksol, termo Lumilagro 1 L, mate imperial, bombilla pico de loro y yerba Taragüí 1 kg.
+              Todo lo que hace falta para cebar en cualquier lado.
             </p>
 
             <div class="wrapper">
-              <del class="del body-3">$40.00</del>
-
-              <span class="span body-1">$20.00</span>
+              <span class="span body-1">99,00 €</span>
             </div>
 
-            <a href="#" class="btn btn-primary">
-              <span class="text text-1">View All Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View All Menu</span>
+            <a href="#encargos" class="btn btn-primary">
+              <span class="text text-1">Encargarlo</span>
+              <span class="text text-2" aria-hidden="true">Encargarlo</span>
             </a>
 
           </div>
         </div>
 
-        <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
-
-        <img src="./assets/images/shape-9.png" width="351" height="462" loading="lazy" alt="" class="shape shape-2">
-
       </section>
 
 
+      <!-- #LA PIZARRA (precios de pulperia.sql) -->
 
-
-
-      <!-- 
-        - #MENU
-      -->
-
-      <section class="section menu" aria-label="menu-label" id="menu">
+      <section class="section menu" aria-label="la pizarra" id="pizarra">
         <div class="container">
 
-          <p class="section-subtitle text-center label-2">Special Selection</p>
+          <p class="section-subtitle text-center label-2">Precios escritos a mano</p>
 
-          <h2 class="headline-1 section-title text-center">Delicious Menu</h2>
+          <h2 class="headline-1 section-title text-center">La pizarra</h2>
 
           <ul class="grid-list">
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-verde">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/playadito.jpg" width="100" height="100" loading="lazy" alt="Playadito Suave 1kg" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Greek Salad</a>
-                    </h3>
-
-                    <span class="badge label-1">Seasonal</span>
-
-                    <span class="span title-2">$25.50</span>
+                    <h3 class="title-3"><span class="card-title">Playadito Suave 1kg</span></h3>
+                    <span class="badge label-1">La más vendida</span>
+                    <span class="span title-2">7,90 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Tomatoes, green bell pepper, sliced cucumber onion, olives, and feta cheese.
+                    Con palo, de Colonia Liebig (Corrientes). Sabor suave, la mejor para empezar.
                   </p>
-
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-verde">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Lasagne"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/rosamonte.jpg" width="100" height="100" loading="lazy" alt="Rosamonte 1kg" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Lasagne</a>
-                    </h3>
-
-                    <span class="span title-2">$40.00</span>
+                    <h3 class="title-3"><span class="card-title">Rosamonte 1kg</span></h3>
+                    <span class="span title-2">8,50 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
+                    Con palo, de Apóstoles (Misiones). Sabor intenso: de las más fuertes del mercado.
                   </p>
-
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-naranja">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Butternut Pumpkin"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/mate-imperial.jpg" width="100" height="100" loading="lazy" alt="Mate imperial de calabaza" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Butternut Pumpkin</a>
-                    </h3>
-
-                    <span class="span title-2">$10.00</span>
+                    <h3 class="title-3"><span class="card-title">Mate imperial</span></h3>
+                    <span class="span title-2">45,00 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Typesetting industry lorem Lorem Ipsum is simply dummy text of the priand.
+                    Calabaza forrada en cuero, con virola de alpaca cincelada. Viene sin curar.
                   </p>
-
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-celeste">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Tokusen Wagyu"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/termo-stanley.jpg" width="100" height="100" loading="lazy" alt="Termo Stanley Classic 1L" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Tokusen Wagyu</a>
-                    </h3>
-
-                    <span class="badge label-1">New</span>
-
-                    <span class="span title-2">$39.00</span>
+                    <h3 class="title-3"><span class="card-title">Termo Stanley 1L</span></h3>
+                    <span class="span title-2">49,00 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices.
+                    Acero de doble pared con tapón cebador. Agua caliente hasta 24 horas.
                   </p>
-
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-rosa">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Olivas Rellenas"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/havanna-mixtos.jpg" width="100" height="100" loading="lazy" alt="Alfajores Havanna Mixtos x12" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Olivas Rellenas</a>
-                    </h3>
-
-                    <span class="span title-2">$25.00</span>
+                    <h3 class="title-3"><span class="card-title">Havanna Mixtos x12</span></h3>
+                    <span class="badge label-1">Mar del Plata</span>
+                    <span class="span title-2">22,00 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Avocados with crab meat, red onion, crab salad stuffed red bell pepper and green bell pepper.
+                    De chocolate y de merengue, rellenos de dulce de leche. La caja amarilla.
                   </p>
-
                 </div>
-
               </div>
             </li>
 
             <li>
-              <div class="menu-card hover:card">
-
+              <div class="menu-card hover:card cat-rosa">
                 <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Opu Fish"
-                    class="img-cover">
+                  <img src="./assets/images/pulperia/ddl-serenisima.jpg" width="100" height="100" loading="lazy" alt="Dulce de leche La Serenísima 400g" class="img-cover">
                 </figure>
-
                 <div>
-
                   <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Opu Fish</a>
-                    </h3>
-
-                    <span class="span title-2">$49.00</span>
+                    <h3 class="title-3"><span class="card-title">Dulce de leche 400g</span></h3>
+                    <span class="badge label-1">Sin TACC</span>
+                    <span class="span title-2">5,50 €</span>
                   </div>
-
                   <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
+                    La Serenísima. Para la tostada del desayuno, o a cucharadas del pote.
                   </p>
-
                 </div>
+              </div>
+            </li>
 
+            <li>
+              <div class="menu-card hover:card cat-amarillo">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/pulperia/chimichurri.jpg" width="100" height="100" loading="lazy" alt="Chimichurri artesanal 250ml" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><span class="card-title">Chimichurri 250ml</span></h3>
+                    <span class="span title-2">6,50 €</span>
+                  </div>
+                  <p class="card-text label-1">
+                    Ajo, perejil, orégano y ají en aceite y vinagre. Arriba del asado o del choripán.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card cat-rojo">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/pulperia/kit-iniciacion.jpg" width="100" height="100" loading="lazy" alt="Kit iniciación al mate" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><span class="card-title">Kit iniciación</span></h3>
+                    <span class="badge label-1">Para empezar</span>
+                    <span class="span title-2">29,00 €</span>
+                  </div>
+                  <p class="card-text label-1">
+                    Mate de algarrobo, bombilla de acero y Playadito 500 g. Para el que nunca tomó mate.
+                  </p>
+                </div>
               </div>
             </li>
 
           </ul>
 
           <p class="menu-text text-center">
-            During winter daily from <span class="span">7:00 pm</span> to <span class="span">9:00 pm</span>
+            Precios en <span class="span">euros</span>, sacados de la base de datos <span class="span">pulperia</span>
           </p>
 
-          <a href="#" class="btn btn-primary">
-            <span class="text text-1">View All Menu</span>
-
-            <span class="text text-2" aria-hidden="true">View All Menu</span>
+          <a href="https://github.com/martinete14/daw2/blob/main/WEBSERVICIO/ExamenTienda/pulperia.sql" class="btn btn-primary" target="_blank" rel="noopener">
+            <span class="text text-1">Ver los 70 productos</span>
+            <span class="text text-2" aria-hidden="true">Ver los 70 productos</span>
           </a>
-
-          <img src="./assets/images/shape-5.png" width="921" height="1036" loading="lazy" alt="shape"
-            class="shape shape-2 move-anim">
-          <img src="./assets/images/shape-6.png" width="343" height="345" loading="lazy" alt="shape"
-            class="shape shape-3 move-anim">
 
         </div>
       </section>
 
 
+      <!-- #FRASE -->
 
-
-
-      <!-- 
-        - #TESTIMONIALS
-      -->
-
-      <section class="section testi text-center has-bg-image"
-        style="background-image: url('./assets/images/testimonial-bg.jpg')" aria-label="testimonials">
+      <section class="section testi text-center has-bg-image" style="background-image: url('./assets/images/pulperia/chapas-oscuras.jpg')" aria-label="frase">
         <div class="container">
 
           <div class="quote">”</div>
 
           <p class="headline-2 testi-text">
-            I wanted to thank you for inviting me down for that amazing dinner the other night. The food was
-            extraordinary.
+            Precios escritos a mano en la pizarra, la lista pegada con cinta y el ticket que se lleva el cliente.
           </p>
 
           <div class="wrapper">
@@ -755,135 +556,95 @@
           </div>
 
           <div class="profile">
-            <img src="./assets/images/testi-avatar.jpg" width="100" height="100" loading="lazy" alt="Sam Jhonson"
-              class="img">
-
-            <p class="label-2 profile-name">Sam Jhonson</p>
+            <img src="./assets/images/pulperia/logo-sello.svg" width="100" height="100" loading="lazy" alt="" class="img">
+            <p class="label-2 profile-name">El almacén de barrio · La historia detrás del diseño</p>
           </div>
 
         </div>
       </section>
 
 
+      <!-- #ENCARGOS (formulario de demostración, no envía datos) -->
 
-
-
-      <!-- 
-        - #RESERVATION
-      -->
-
-      <section class="reservation">
+      <section class="reservation" id="encargos">
         <div class="container">
 
           <div class="form reservation-form bg-black-10">
 
-            <form action="" class="form-left">
+            <form action="#" class="form-left" data-encargo-form>
 
-              <h2 class="headline-1 text-center">Online Reservation</h2>
+              <h2 class="headline-1 text-center">Encargá tu kit</h2>
 
               <p class="form-text text-center">
-                Booking request <a href="tel:+88123123456" class="link">+88-123-123456</a>
-                or fill out the order form
+                Es una demo: el formulario <span class="link">no manda nada</span>, solo arma la nota del pedido.
               </p>
 
               <div class="input-wrapper">
-                <input type="text" name="name" placeholder="Your Name" autocomplete="off" class="input-field">
-
-                <input type="tel" name="phone" placeholder="Phone Number" autocomplete="off" class="input-field">
+                <input type="text" name="nombre" placeholder="Tu nombre" autocomplete="off" class="input-field" required>
+                <input type="tel" name="telefono" placeholder="Teléfono" autocomplete="off" class="input-field">
               </div>
 
               <div class="input-wrapper">
 
                 <div class="icon-wrapper">
-                  <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
-
-                  <select name="person" class="input-field">
-                    <option value="1-person">1 Person</option>
-                    <option value="2-person">2 Person</option>
-                    <option value="3-person">3 Person</option>
-                    <option value="4-person">4 Person</option>
-                    <option value="5-person">5 Person</option>
-                    <option value="6-person">6 Person</option>
-                    <option value="7-person">7 Person</option>
+                  <ion-icon name="gift-outline" aria-hidden="true"></ion-icon>
+                  <select name="kit" class="input-field">
+                    <option value="Kit iniciación al mate">Kit iniciación · 29 €</option>
+                    <option value="Kit matero completo">Kit matero · 99 €</option>
+                    <option value="Kit viajero">Kit viajero · 59 €</option>
+                    <option value="Kit dulce">Kit dulce · 29 €</option>
+                    <option value="Kit asado criollo">Kit asado · 19 €</option>
+                    <option value="Kit degustación de yerbas">Kit degustación · 32 €</option>
+                    <option value="Kit desayuno argentino">Kit desayuno · 15 €</option>
                   </select>
-
                   <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
                 </div>
 
                 <div class="icon-wrapper">
                   <ion-icon name="calendar-clear-outline" aria-hidden="true"></ion-icon>
-
-                  <input type="date" name="reservation-date" class="input-field">
-
+                  <input type="date" name="fecha" class="input-field">
                   <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
                 </div>
 
                 <div class="icon-wrapper">
-                  <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
-
-                  <select name="person" class="input-field">
-                    <option value="08:00am">08 : 00 am</option>
-                    <option value="09:00am">09 : 00 am</option>
-                    <option value="010:00am">10 : 00 am</option>
-                    <option value="011:00am">11 : 00 am</option>
-                    <option value="012:00am">12 : 00 am</option>
-                    <option value="01:00pm">01 : 00 pm</option>
-                    <option value="02:00pm">02 : 00 pm</option>
-                    <option value="03:00pm">03 : 00 pm</option>
-                    <option value="04:00pm">04 : 00 pm</option>
-                    <option value="05:00pm">05 : 00 pm</option>
-                    <option value="06:00pm">06 : 00 pm</option>
-                    <option value="07:00pm">07 : 00 pm</option>
-                    <option value="08:00pm">08 : 00 pm</option>
-                    <option value="09:00pm">09 : 00 pm</option>
-                    <option value="10:00pm">10 : 00 pm</option>
+                  <ion-icon name="cube-outline" aria-hidden="true"></ion-icon>
+                  <select name="entrega" class="input-field">
+                    <option value="Retiro en el almacén">Retiro en el almacén</option>
+                    <option value="Envío a casa">Envío a casa</option>
                   </select>
-
                   <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
                 </div>
 
               </div>
 
-              <textarea name="message" placeholder="Message" autocomplete="off" class="input-field"></textarea>
+              <textarea name="nota" placeholder="¿Es para regalar? Dejá la dedicatoria" autocomplete="off" class="input-field"></textarea>
 
               <button type="submit" class="btn btn-secondary">
-                <span class="text text-1">Book A Table</span>
-
-                <span class="text text-2" aria-hidden="true">Book A Table</span>
+                <span class="text text-1">Anotar el encargo</span>
+                <span class="text text-2" aria-hidden="true">Anotar el encargo</span>
               </button>
+
+              <p class="ticket" data-ticket hidden></p>
 
             </form>
 
-            <div class="form-right text-center" style="background-image: url('./assets/images/form-pattern.png')">
+            <div class="form-right text-center">
 
-              <h2 class="headline-1 text-center">Contact Us</h2>
+              <h2 class="headline-1 text-center">El almacén</h2>
 
-              <p class="contact-label">Booking Request</p>
-
-              <a href="tel:+88123123456" class="body-1 contact-number hover-underline">+88-123-123456</a>
+              <p class="contact-label">Dirección</p>
+              <p class="body-1 contact-number">localhost/pulperia</p>
 
               <div class="separator"></div>
 
-              <p class="contact-label">Location</p>
+              <p class="contact-label">Servido por</p>
+              <p class="body-4">nginx en Ubuntu Server<br>dentro de VirtualBox</p>
 
-              <address class="body-4">
-                Restaurant St, Delicious City, <br>
-                London 9578, UK
-              </address>
+              <p class="contact-label">Horario</p>
+              <p class="body-4">Mientras la máquina<br>virtual esté encendida</p>
 
-              <p class="contact-label">Lunch Time</p>
-
-              <p class="body-4">
-                Monday to Sunday <br>
-                11.00 am - 2.30pm
-              </p>
-
-              <p class="contact-label">Dinner Time</p>
-
-              <p class="body-4">
-                Monday to Sunday <br>
-                05.00 pm - 10.00pm
-              </p>
+              <p class="contact-label">Clonado de</p>
+              <p class="body-4">github.com/martinete14<br>/la-pulperia</p>
 
             </div>
 
@@ -893,175 +654,118 @@
       </section>
 
 
+      <!-- #POR QUÉ -->
 
-
-
-      <!-- 
-        - #FEATURES
-      -->
-
-      <section class="section features text-center" aria-label="features">
+      <section class="section features text-center" aria-label="por qué La Pulpería">
         <div class="container">
 
-          <p class="section-subtitle label-2">Why Choose Us</p>
+          <p class="section-subtitle label-2">Por qué La Pulpería</p>
 
-          <h2 class="headline-1 section-title">Our Strength</h2>
+          <h2 class="headline-1 section-title">Lo de allá, acá</h2>
 
           <ul class="grid-list">
 
             <li class="feature-item">
               <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icon">
+                <div class="card-icon tinta-fondo-verde">
+                  <ion-icon name="leaf-outline"></ion-icon>
                 </div>
-
-                <h3 class="title-2 card-title">Hygienic Food</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+                <h3 class="title-2 card-title">30 yerbas</h3>
+                <p class="label-1 card-text">Con palo, sin palo, barbacuá, orgánicas y chimarrão.</p>
               </div>
             </li>
 
             <li class="feature-item">
               <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                <div class="card-icon tinta-fondo-naranja">
+                  <ion-icon name="cafe-outline"></ion-icon>
                 </div>
-
-                <h3 class="title-2 card-title">Fresh Environment</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+                <h3 class="title-2 card-title">Mates curados a mano</h3>
+                <p class="label-1 card-text">Calabaza, algarrobo y bombillas de alpaca, acero o caña.</p>
               </div>
             </li>
 
             <li class="feature-item">
               <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icon">
+                <div class="card-icon tinta-fondo-rosa">
+                  <ion-icon name="heart-outline"></ion-icon>
                 </div>
-
-                <h3 class="title-2 card-title">Skilled Chefs</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+                <h3 class="title-2 card-title">Del kiosco a la caja</h3>
+                <p class="label-1 card-text">Del Guaymallén de los recreos al Havanna de la costa.</p>
               </div>
             </li>
 
             <li class="feature-item">
               <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
+                <div class="card-icon tinta-fondo-rojo">
+                  <ion-icon name="gift-outline"></ion-icon>
                 </div>
-
-                <h3 class="title-2 card-title">Event & Party</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+                <h3 class="title-2 card-title">Kits para regalar</h3>
+                <p class="label-1 card-text">Para empezar, para viajar o para extrañar un poco menos.</p>
               </div>
             </li>
 
           </ul>
-
-          <img src="./assets/images/shape-7.png" width="208" height="178" loading="lazy" alt="shape"
-            class="shape shape-1">
-
-          <img src="./assets/images/shape-8.png" width="120" height="115" loading="lazy" alt="shape"
-            class="shape shape-2">
 
         </div>
       </section>
 
 
+      <!-- #AFICHES -->
 
-
-
-      <!-- 
-        - #EVENT
-      -->
-
-      <section class="section event bg-black-10" aria-label="event">
+      <section class="section event bg-black-10" aria-label="consejos" id="afiches">
         <div class="container">
 
-          <p class="section-subtitle label-2 text-center">Recent Updates</p>
+          <p class="section-subtitle label-2 text-center">Pegados en la persiana</p>
 
-          <h2 class="section-title headline-1 text-center">Upcoming Event</h2>
+          <h2 class="section-title headline-1 text-center">Consejos de almacén</h2>
 
           <ul class="grid-list">
 
             <li>
               <div class="event-card has-before hover:shine">
-
                 <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-15">15/09/2022</time>
+                  <img src="./assets/images/pulperia/afiche-curar-mate.jpg" width="350" height="450" loading="lazy" alt="Afiche: curá el mate" class="img-cover">
+                  <span class="publish-date label-2">N.º 01</span>
                 </div>
-
                 <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Food, Flavour</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
+                  <p class="card-subtitle label-2 text-center">Mates</p>
+                  <h3 class="card-title title-2 text-center">Antes de usarlo, el mate se cura un día con yerba y agua tibia.</h3>
                 </div>
-
               </div>
             </li>
 
             <li>
               <div class="event-card has-before hover:shine">
-
                 <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-08">08/09/2022</time>
+                  <img src="./assets/images/pulperia/afiche-80-grados.jpg" width="350" height="450" loading="lazy" alt="Afiche: 80 grados, no hierve" class="img-cover">
+                  <span class="publish-date label-2">N.º 02</span>
                 </div>
-
                 <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Healthy Food</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
+                  <p class="card-subtitle label-2 text-center">Termos y pavas</p>
+                  <h3 class="card-title title-2 text-center">El agua para el mate va entre 80 y 85 °C: si hierve, quema la yerba.</h3>
                 </div>
-
               </div>
             </li>
 
             <li>
               <div class="event-card has-before hover:shine">
-
                 <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-03">03/09/2022</time>
+                  <img src="./assets/images/pulperia/afiche-asado.jpg" width="350" height="450" loading="lazy" alt="Afiche: para el asado" class="img-cover">
+                  <span class="publish-date label-2">N.º 03</span>
                 </div>
-
                 <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Recipie</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
+                  <p class="card-subtitle label-2 text-center">Almacén criollo</p>
+                  <h3 class="card-title title-2 text-center">El chimichurri, una vez abierto, se guarda en la heladera.</h3>
                 </div>
-
               </div>
             </li>
 
           </ul>
 
-          <a href="#" class="btn btn-primary">
-            <span class="text text-1">View Our Blog</span>
-
-            <span class="text text-2" aria-hidden="true">View Our Blog</span>
+          <a href="https://github.com/martinete14/daw2/tree/main/WEBSERVICIO/ExamenTienda" class="btn btn-primary" target="_blank" rel="noopener">
+            <span class="text text-1">Más en la tienda</span>
+            <span class="text text-2" aria-hidden="true">Más en la tienda</span>
           </a>
 
         </div>
@@ -1071,36 +775,23 @@
   </main>
 
 
+  <!-- #FOOTER -->
 
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
-  <footer class="footer section has-bg-image text-center"
-    style="background-image: url('./assets/images/footer-bg.jpg')">
+  <footer class="footer section has-bg-image text-center" style="background-image: url('./assets/images/pulperia/chapas-pie.jpg')">
     <div class="container">
 
       <div class="footer-top grid-list">
 
         <div class="footer-brand has-before has-after">
 
-          <a href="#" class="logo">
-            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="grilli home">
+          <a href="#top" class="logo">
+            <img src="./assets/images/pulperia/logo-sello.svg" width="50" height="50" loading="lazy" alt="">
+            <span class="logo-text">La Pulpería</span>
           </a>
 
-          <address class="body-4">
-            Restaurant St, Delicious City, London 9578, UK
-          </address>
+          <address class="body-4">Almacén y bodegón porteño · localhost/pulperia</address>
 
-          <a href="mailto:booking@grilli.com" class="body-4 contact-link">booking@grilli.com</a>
-
-          <a href="tel:+88123123456" class="body-4 contact-link">Booking Request : +88-123-123456</a>
-
-          <p class="body-4">
-            Open : 09:00 am - 01:00 pm
-          </p>
+          <p class="body-4">Proyecto de Martín Villagra para Despliegue de Aplicaciones Web, 2.º DAW (Ilerna).</p>
 
           <div class="wrapper">
             <div class="separator"></div>
@@ -1108,116 +799,63 @@
             <div class="separator"></div>
           </div>
 
-          <p class="title-1">Get News & Offers</p>
+          <p class="title-1">La lista de la semana</p>
 
-          <p class="label-1">
-            Subscribe us & Get <span class="span">25% Off.</span>
-          </p>
+          <p class="label-1">Una yerba nueva cada viernes. <span class="span">Es una demo.</span></p>
 
-          <form action="" class="input-wrapper">
+          <form action="#" class="input-wrapper" data-lista-form>
             <div class="icon-wrapper">
               <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-
-              <input type="email" name="email_address" placeholder="Your email" autocomplete="off" class="input-field">
+              <input type="email" name="email" placeholder="Tu email" autocomplete="off" class="input-field" required>
             </div>
-
             <button type="submit" class="btn btn-secondary">
-              <span class="text text-1">Subscribe</span>
-
-              <span class="text text-2" aria-hidden="true">Subscribe</span>
+              <span class="text text-1">Anotarme</span>
+              <span class="text text-2" aria-hidden="true">Anotarme</span>
             </button>
           </form>
 
         </div>
 
         <ul class="footer-list">
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Home</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Menus</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">About Us</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Our Chefs</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Contact</a>
-          </li>
-
+          <li><a href="#home" class="label-2 footer-link hover-underline">Inicio</a></li>
+          <li><a href="#pizarra" class="label-2 footer-link hover-underline">La pizarra</a></li>
+          <li><a href="#historia" class="label-2 footer-link hover-underline">La historia</a></li>
+          <li><a href="#afiches" class="label-2 footer-link hover-underline">Consejos</a></li>
+          <li><a href="#encargos" class="label-2 footer-link hover-underline">Encargos</a></li>
         </ul>
 
         <ul class="footer-list">
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Facebook</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Instagram</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Youtube</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Google Map</a>
-          </li>
-
+          <li><a href="https://github.com/martinete14" class="label-2 footer-link hover-underline" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://github.com/martinete14/la-pulperia" class="label-2 footer-link hover-underline" target="_blank" rel="noopener">Este repo</a></li>
+          <li><a href="https://github.com/martinete14/daw2" class="label-2 footer-link hover-underline" target="_blank" rel="noopener">daw2</a></li>
+          <li><a href="/portfolio/" class="label-2 footer-link hover-underline">Mi portfolio</a></li>
+          <li><a href="https://github.com/codewithsadee/grilli" class="label-2 footer-link hover-underline" target="_blank" rel="noopener">Plantilla Grilli</a></li>
         </ul>
 
       </div>
 
       <div class="footer-bottom">
-
         <p class="copyright">
-          &copy; 2022 Grilli. All Rights Reserved | Crafted by <a href="https://github.com/codewithsadee"
-            target="_blank" class="link">codewithsadee</a>
+          © 2026 La Pulpería · Martín Villagra. Basado en la plantilla
+          <a href="https://github.com/codewithsadee/grilli" target="_blank" rel="noopener" class="link">Grilli</a>
+          de codewithsadee (MIT).
         </p>
-
       </div>
 
     </div>
   </footer>
 
 
+  <!-- #BACK TO TOP -->
 
-
-
-  <!-- 
-    - #BACK TO TOP
-  -->
-
-  <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
+  <a href="#top" class="back-top-btn active" aria-label="Volver arriba" data-back-top-btn>
     <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
   </a>
 
 
-
-
-
-  <!-- 
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!-- 
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="./assets/js/pulperia.js"></script>
+  <script type="module" src="./assets/vendor/ionicons/ionicons.esm.js"></script>
 
 </body>
 

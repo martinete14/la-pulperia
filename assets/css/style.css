@@ -3,7 +3,8 @@
 \*-----------------------------------*/
 
 /**
- * copyright 2022 codewithsadee
+ * copyright 2022 codewithsadee (MIT)
+ * tintas y letras cambiadas por Martín Villagra para La Pulpería, 2026
  */
 
 
@@ -20,16 +21,16 @@
    * COLORS
    */
 
-  --gold-crayola: hsl(38, 61%, 73%);
-  --quick-silver: hsla(0, 0%, 65%, 1);
+  --gold-crayola: #ffe600; /* amarillo flúor de La Pulpería */
+  --quick-silver: #c9c8c2;
   --davys-grey: hsla(30, 3%, 34%, 1);
-  --smoky-black-1: hsla(40, 12%, 5%, 1);
-  --smoky-black-2: hsla(30, 8%, 5%, 1);
-  --smoky-black-3: hsla(0, 3%, 7%, 1);
-  --eerie-black-1: hsla(210, 4%, 9%, 1);
-  --eerie-black-2: hsla(210, 4%, 11%, 1);
-  --eerie-black-3: hsla(180, 2%, 8%, 1);
-  --eerie-black-4: hsla(0, 0%, 13%, 1);
+  --smoky-black-1: #141414; /* tinta */
+  --smoky-black-2: #0f0f0f;
+  --smoky-black-3: #121212;
+  --eerie-black-1: #1b1b1b;
+  --eerie-black-2: #1f1f1f;
+  --eerie-black-3: #181818;
+  --eerie-black-4: #222222;
   --white: hsla(0, 0%, 100%, 1);
   --white-alpha-20: hsla(0, 0%, 100%, 0.2);
   --white-alpha-10: hsla(0, 0%, 100%, 0.1);
@@ -49,8 +50,8 @@
    */
 
   /* font-family */
-  --fontFamily-forum: 'Forum', cursive;
-  --fontFamily-dm_sans: 'DM Sans', sans-serif;
+  --fontFamily-forum: 'Anton', 'Arial Narrow', Impact, sans-serif; /* títulos: letra de afiche */
+  --fontFamily-dm_sans: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif; /* texto */
 
   /* font-size */
   --fontSize-display-1: calc(1.3rem + 6.7vw);
@@ -323,7 +324,7 @@ body.nav-active { overflow: hidden; }
 }
 
 .section-subtitle::after {
-  content: url('../images/separator.svg');
+  content: ""; /* el separador dorado se reemplaza en pulperia.css */
   display: block;
   width: 100px;
   margin-inline: auto;
@@ -918,7 +919,7 @@ body.nav-active { overflow: hidden; }
   transform: translateX(-50%);
   width: 140px;
   height: 100%;
-  background-image: url('../images/img-pattern.svg');
+  background-image: none;
   background-position: center;
   background-size: cover;
   background-repeat: repeat;
@@ -989,13 +990,13 @@ body.nav-active { overflow: hidden; }
   left: 50%;
   transform: translateX(-50%);
   width: 140px;
-  background-image: url('../images/img-pattern.svg');
+  background-image: none;
   background-repeat: repeat;
 }
 
 .about .abs-img-2::before {
   inset: 0;
-  background-image: url('../images/badge-2-bg.png');
+  background-image: none;
   background-repeat: no-repeat;
   background-size: contain;
   animation: rotate360 15s linear infinite;
@@ -1311,7 +1312,7 @@ textarea.input-field {
 .footer-brand {
   position: relative;
   padding: 50px 40px;
-  background: var(--smoky-black-1) url("../images/footer-form-bg.png");
+  background: var(--smoky-black-1);
   background-position: center top;
   background-repeat: repeat;
 }
@@ -1321,7 +1322,7 @@ textarea.input-field {
   top: 0;
   width: 15px;
   height: 100%;
-  background-image: url("../images/footer-form-pattern.svg");
+  background-image: none;
 }
 
 .footer-brand::before { left: 0; }
